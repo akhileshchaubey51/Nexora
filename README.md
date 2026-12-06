@@ -2,7 +2,11 @@
 
 > **Connect. Collaborate. Create Without Limits.**
 
-NEXORA is a full-stack real-time collaboration platform combining multi-user WebRTC video conferencing, browser screen sharing, persistent team messaging, secure file sharing, live collaborative whiteboards, Focus Rooms, Kanban task management, optional AI Meeting Memory, and a role-protected Admin Console.
+- **Live Preview:** https://nexora-platform-dx76.onrender.com
+- **API Health Check:** https://nexora-platform-dx76.onrender.com/api/v1/health
+- **Repository:** https://github.com/akhileshchaubey51/Nexora
+
+NEXORA is a full-stack real-time collaboration platform combining multi-user WebRTC video conferencing, browser screen sharing, persistent team messaging, secure file sharing, live collaborative whiteboards (PDF/Image/Word Doc annotation, Dual Glow 2s/5s vanishing pen, Board & Ink color palettes, live Attendance CSV/PDF export), Focus Rooms, Kanban task management, optional AI Meeting Memory, and a role-protected Admin Console.
 
 ---
 
@@ -14,7 +18,7 @@ NEXORA is a full-stack real-time collaboration platform combining multi-user Web
 ### Installation
 
 ```bash
-git clone <your-repo-url> nexora
+git clone https://github.com/akhileshchaubey51/Nexora.git nexora
 cd nexora
 npm install
 copy .env.example .env
@@ -40,22 +44,23 @@ npm run dev
 
 ---
 
-## 2. Production Deployment
+## 2. Production Deployment (Render + PostgreSQL)
 
-1. Provision PostgreSQL (or use `docker compose up -d postgres livekit` from `docker-compose.yml`).
-2. Configure `.env` with strong secrets (`JWT_ACCESS_SECRET`, `JWT_REFRESH_SECRET`), `NODE_ENV=production`, `USE_PGLITE=false`, `COOKIE_SECURE=true`, `HTTPS` reverse proxy (Nginx/Caddy/Cloudflare), and your `DATABASE_URL`.
-3. Optional external services:
+1. Deploy using the included `render.yaml` Blueprint (Express serves `client/dist`, `/api/v1`, and `/socket.io` on a single origin).
+2. Provision PostgreSQL (Render PostgreSQL, Neon, or `docker compose up -d postgres livekit` from `docker-compose.yml`).
+3. Configure environment variables (`NODE_ENV=production`, `USE_PGLITE=false`, `COOKIE_SECURE=true`, strong `JWT_ACCESS_SECRET` / `JWT_REFRESH_SECRET`, and `DATABASE_URL`).
+4. Optional external services:
    - **STUN/TURN (`coturn`):** Set `TURN_URL`, `TURN_USERNAME`, `TURN_CREDENTIAL` for strict corporate NATs.
    - **LiveKit SFU:** Set `LIVEKIT_URL`, `LIVEKIT_API_KEY`, `LIVEKIT_API_SECRET` to automatically enable SFU scaling for larger meetings.
-   - **AI Assistant & Translation:** Set `AI_PROVIDER=gemini` with `GEMINI_API_KEY` (or `AI_PROVIDER=openai` with `OPENAI_API_KEY`). Without a key, NEXORA displays a clear unconfigured notice and never fakes AI outputs.
+   - **AI Assistant & Translation:** Set `AI_PROVIDER=groq` with `GROQ_API_KEY` (or `gemini` / `openai`). Without a key, NEXORA displays a clear unconfigured notice and never fakes AI outputs.
    - **SMTP:** Configure `SMTP_HOST`, `SMTP_USER`, `SMTP_PASS` for live verification/reset emails.
-4. Run migrations and build:
+5. Build & Start:
    ```bash
-   npx --workspace=server prisma migrate deploy
+   npx prisma generate --schema=server/prisma/schema.prisma
    npm run build
-   npm run start --workspace=server
+   npx prisma db push --schema=server/prisma/schema.prisma --skip-generate
+   node server/dist/index.js
    ```
-   Serve `client/dist` behind your reverse proxy or CDN and proxy `/api` + `/socket.io` to the Node server.
 
 ---
 
