@@ -1,0 +1,14 @@
+node_modules/
+dist/
+build/
+*.tsbuildinfo
+.env
+.env.local
+server/.env
+server/data/
+server/storage/
+client/.vite/
+playwright-report/
+test-results/
+*.log
+.DS_Store
