@@ -1,0 +1,25 @@
+/* ==========================================================================
+   NEXORA Typography System — Outfit Display + Plus Jakarta Sans Body
+   Uniformly scaled for high-DPI clarity and comfortable long-session reading.
+   ========================================================================== */
+
+:root {
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-display: 'Outfit', 'Plus Jakarta Sans', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --text-display: clamp(2rem, 1.65rem + 1.6vw, 2.85rem);
+  --text-h1: clamp(1.6rem, 1.4rem + 0.9vw, 2.15rem);
+  --text-h2: clamp(1.25rem, 1.15rem + 0.45vw, 1.55rem);
+  --text-h3: clamp(1.1rem, 1.02rem + 0.25vw, 1.25rem);
+  --text-body-lg: 1.125rem;
+  --text-body: 1rem;
+  --text-body-sm: 0.9375rem;
+  --text-caption: 0.875rem;
+  --text-label: 0.8125rem;
+
+  --leading-tight: 1.22;
+  --leading-snug: 1.38;
+  --leading-normal: 1.58;
+  --leading-relaxed: 1.68;
+}

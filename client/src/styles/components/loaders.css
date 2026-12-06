@@ -1,0 +1,61 @@
+.nexora-skeleton {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius-md);
+  background-color: var(--bg-card-elevated);
+}
+
+.nexora-skeleton::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  transform: translateX(-100%);
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(255, 255, 255, 0.08),
+    transparent
+  );
+  animation: nexora-shimmer 1.6s infinite;
+}
+
+.nexora-dots-loader {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.nexora-dots-loader > span {
+  width: 6px;
+  height: 6px;
+  border-radius: var(--radius-full);
+  background-color: var(--accent-primary);
+  animation: nexora-dot-bounce 1.2s infinite ease-in-out both;
+}
+
+.nexora-dots-loader > span:nth-child(2) {
+  animation-delay: 0.16s;
+}
+
+.nexora-dots-loader > span:nth-child(3) {
+  animation-delay: 0.32s;
+}
+
+.nexora-wave-loader {
+  display: inline-flex;
+  align-items: flex-end;
+  gap: 2px;
+  height: 16px;
+}
+
+.nexora-wave-loader > span {
+  width: 3px;
+  height: 6px;
+  border-radius: var(--radius-full);
+  background: var(--accent-primary);
+  animation: nexora-wave-bar 1s infinite ease-in-out;
+}
+
+.nexora-wave-loader > span:nth-child(2) { animation-delay: 0.12s; }
+.nexora-wave-loader > span:nth-child(3) { animation-delay: 0.24s; }
+.nexora-wave-loader > span:nth-child(4) { animation-delay: 0.36s; }

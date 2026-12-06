@@ -1,0 +1,31 @@
+.nexora-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(4, 15, 20, 0.68);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+.nexora-modal-panel {
+  border-radius: var(--radius-2xl);
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-xl);
+}
+
+.nexora-dropdown-menu {
+  border-radius: var(--radius-xl);
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-lg);
+}
+
+.nexora-tooltip {
+  border-radius: var(--radius-sm);
+  background: var(--bg-card-elevated);
+  color: var(--text-primary);
+  border: 1px solid var(--border-strong);
+  padding: 0.25rem 0.5rem;
+  font-size: var(--text-label);
+  box-shadow: var(--shadow-sm);
+}

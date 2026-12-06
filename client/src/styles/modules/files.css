@@ -1,0 +1,16 @@
+.nexora-mod-files {
+  --module-accent: var(--mod-files);
+  --module-accent-soft: var(--mod-files-soft);
+}
+
+.nexora-dropzone {
+  border: 2px dashed var(--border-subtle);
+  border-radius: var(--radius-xl);
+  background: var(--bg-secondary);
+  transition: border-color var(--duration-fast) var(--ease-out), background-color var(--duration-fast) var(--ease-out);
+}
+
+.nexora-dropzone--active {
+  border-color: var(--mod-files);
+  background: var(--mod-files-soft);
+}

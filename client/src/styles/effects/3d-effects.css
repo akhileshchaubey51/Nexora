@@ -1,0 +1,30 @@
+.nexora-3d-perspective {
+  perspective: 1100px;
+}
+
+.nexora-3d-card {
+  transform-style: preserve-3d;
+  transition: transform var(--duration-smooth) var(--ease-out), box-shadow var(--duration-smooth) var(--ease-out);
+}
+
+.nexora-3d-flip-wrap {
+  perspective: 1000px;
+}
+
+.nexora-3d-flip-inner {
+  position: relative;
+  transform-style: preserve-3d;
+  transition: transform 550ms var(--ease-out);
+}
+
+.nexora-3d-flip-wrap[data-flipped='true'] .nexora-3d-flip-inner {
+  transform: rotateY(180deg);
+}
+
+.nexora-3d-face {
+  backface-visibility: hidden;
+}
+
+.nexora-3d-face--back {
+  transform: rotateY(180deg);
+}

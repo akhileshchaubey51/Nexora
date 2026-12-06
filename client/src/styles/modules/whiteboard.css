@@ -1,0 +1,15 @@
+.nexora-mod-whiteboard {
+  --module-accent: var(--mod-whiteboard);
+  --module-accent-soft: var(--mod-whiteboard-soft);
+}
+
+.nexora-whiteboard-surface {
+  background: #08171d;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-xl);
+}
+
+.nexora-whiteboard-tool--active {
+  background: var(--mod-whiteboard);
+  color: #1a1408;
+}

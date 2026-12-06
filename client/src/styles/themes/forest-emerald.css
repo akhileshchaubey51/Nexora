@@ -1,0 +1,67 @@
+/* Primary Theme: FOREST EMERALD (Dark & Light Botanical Surfaces) */
+:root,
+[data-preset='forest-emerald'][data-theme='dark'],
+[data-preset='forest-emerald'].dark {
+  --bg-primary: var(--forest-950);
+  --bg-secondary: var(--forest-900);
+  --bg-card: var(--surface-dark);
+  --bg-card-elevated: var(--surface-elevated);
+  --bg-input: #0b2619;
+  --bg-glass: rgba(16, 46, 32, 0.72);
+  --bg-glass-strong: rgba(9, 43, 27, 0.88);
+  --border-subtle: rgba(217, 244, 90, 0.15);
+  --border-strong: rgba(217, 244, 90, 0.34);
+
+  --accent-primary: var(--lime-300);
+  --accent-primary-hover: var(--lime-200);
+  --accent-secondary: var(--mint-400);
+  --accent-contrast: #092b1b;
+  --accent-soft: rgba(217, 244, 90, 0.15);
+  --accent-glow: rgba(217, 244, 90, 0.28);
+  --focus-ring: rgba(217, 244, 90, 0.45);
+
+  --text-primary: #f5f8f2;
+  --text-secondary: #b7cdbb;
+  --text-muted: #7ea087;
+
+  --aurora-1: rgba(35, 134, 83, 0.36);
+  --aurora-2: rgba(145, 203, 163, 0.2);
+  --aurora-3: rgba(23, 107, 69, 0.34);
+
+  --chart-1: #d9f45a;
+  --chart-2: #328b58;
+  --chart-3: #91cba3;
+}
+
+[data-preset='forest-emerald'][data-theme='light'],
+[data-preset='forest-emerald'].light {
+  --bg-primary: var(--app-background);
+  --bg-secondary: #dceadd;
+  --bg-card: #ffffff;
+  --bg-card-elevated: #f5faf6;
+  --bg-input: #ffffff;
+  --bg-glass: rgba(255, 255, 255, 0.84);
+  --bg-glass-strong: rgba(232, 242, 234, 0.94);
+  --border-subtle: rgba(16, 69, 44, 0.14);
+  --border-strong: rgba(16, 69, 44, 0.28);
+
+  --accent-primary: var(--forest-700);
+  --accent-primary-hover: var(--emerald-600);
+  --accent-secondary: var(--emerald-500);
+  --accent-contrast: #f5f8f2;
+  --accent-soft: rgba(23, 107, 69, 0.12);
+  --accent-glow: rgba(35, 134, 83, 0.24);
+  --focus-ring: rgba(23, 107, 69, 0.35);
+
+  --text-primary: #092b1b;
+  --text-secondary: #325442;
+  --text-muted: #5c7c69;
+
+  --aurora-1: rgba(50, 139, 88, 0.18);
+  --aurora-2: rgba(145, 203, 163, 0.24);
+  --aurora-3: rgba(217, 244, 90, 0.16);
+
+  --chart-1: #176b45;
+  --chart-2: #328b58;
+  --chart-3: #91cba3;
+}

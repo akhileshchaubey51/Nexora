@@ -1,0 +1,93 @@
+.nexora-btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  border-radius: var(--radius-md);
+  transition:
+    transform var(--duration-instant) var(--ease-out),
+    background-color var(--duration-fast) var(--ease-out),
+    border-color var(--duration-fast) var(--ease-out),
+    box-shadow var(--duration-fast) var(--ease-out),
+    opacity var(--duration-fast) var(--ease-out);
+  cursor: pointer;
+}
+
+.nexora-btn:active:not(:disabled) {
+  transform: scale(0.975);
+}
+
+.nexora-btn--primary {
+  background: var(--gradient-brand);
+  color: var(--accent-contrast);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: var(--shadow-sm), var(--shadow-glow);
+}
+
+.nexora-btn--primary:hover:not(:disabled) {
+  filter: brightness(1.06);
+  transform: translateY(-1px);
+}
+
+.nexora-btn--secondary {
+  background: var(--bg-card-elevated);
+  color: var(--text-primary);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-xs);
+}
+
+.nexora-btn--secondary:hover:not(:disabled) {
+  border-color: var(--border-strong);
+  background: var(--bg-secondary);
+}
+
+.nexora-btn--outline {
+  background: transparent;
+  color: var(--accent-primary);
+  border: 1px solid var(--accent-primary);
+}
+
+.nexora-btn--outline:hover:not(:disabled) {
+  background: var(--accent-soft);
+}
+
+.nexora-btn--ghost {
+  background: transparent;
+  color: var(--text-secondary);
+  border: 1px solid transparent;
+}
+
+.nexora-btn--ghost:hover:not(:disabled) {
+  color: var(--text-primary);
+  background: var(--surface-highlight);
+}
+
+.nexora-btn--danger {
+  background: var(--danger-soft);
+  color: var(--danger);
+  border: 1px solid rgba(228, 109, 114, 0.32);
+}
+
+.nexora-btn--danger:hover:not(:disabled) {
+  background: var(--danger);
+  color: #ffffff;
+}
+
+.nexora-btn--success {
+  background: var(--success-soft);
+  color: var(--success);
+  border: 1px solid rgba(50, 185, 137, 0.32);
+}
+
+.nexora-btn--success:hover:not(:disabled) {
+  background: var(--success);
+  color: #052019;
+}
+
+.nexora-btn--fab {
+  border-radius: var(--radius-full);
+  box-shadow: var(--shadow-floating), var(--shadow-glow);
+}

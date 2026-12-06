@@ -1,0 +1,29 @@
+.nexora-table-wrap {
+  overflow-x: auto;
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-card);
+}
+
+.nexora-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: var(--text-body-sm);
+}
+
+.nexora-table thead {
+  background: var(--bg-secondary);
+  color: var(--text-secondary);
+  font-size: var(--text-caption);
+}
+
+.nexora-table th,
+.nexora-table td {
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.nexora-table tbody tr:hover {
+  background: var(--surface-highlight);
+}

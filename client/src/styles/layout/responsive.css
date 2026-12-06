@@ -1,0 +1,17 @@
+/* Container Query & Fluid Breakpoint Helpers */
+.nexora-cq-panel {
+  container-type: inline-size;
+}
+
+.nexora-fluid-grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr));
+}
+
+@container (max-width: 520px) {
+  .nexora-cq-stack {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}

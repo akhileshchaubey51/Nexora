@@ -1,0 +1,27 @@
+.nexora-app-shell {
+  position: relative;
+  display: flex;
+  min-height: 100dvh;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+.nexora-main-column {
+  display: flex;
+  flex: 1 1 0%;
+  min-width: 0;
+  flex-direction: column;
+}
+
+.nexora-main-content {
+  flex: 1 1 0%;
+  padding-inline: var(--page-padding-inline);
+  padding-block: var(--page-padding-block);
+  padding-bottom: 5.5rem;
+}
+
+@media (min-width: 768px) {
+  .nexora-main-content {
+    padding-bottom: 2rem;
+  }
+}

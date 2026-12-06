@@ -1,0 +1,30 @@
+.nexora-hover-lift {
+  transition: transform var(--duration-standard) var(--ease-out), box-shadow var(--duration-standard) var(--ease-out);
+}
+
+.nexora-hover-lift:hover {
+  transform: translateY(-3px);
+}
+
+.nexora-hover-spotlight {
+  position: relative;
+  overflow: hidden;
+}
+
+.nexora-hover-spotlight::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  pointer-events: none;
+  background: radial-gradient(
+    260px circle at var(--spot-x, 50%) var(--spot-y, 50%),
+    var(--accent-soft),
+    transparent 70%
+  );
+  transition: opacity var(--duration-standard) var(--ease-out);
+}
+
+.nexora-hover-spotlight:hover::after {
+  opacity: 1;
+}

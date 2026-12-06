@@ -1,0 +1,4 @@
+.nexora-mod-analytics {
+  --module-accent: var(--mod-analytics);
+  --module-accent-soft: var(--mod-analytics-soft);
+}

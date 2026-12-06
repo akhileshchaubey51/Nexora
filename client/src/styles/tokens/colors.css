@@ -1,0 +1,51 @@
+/* ==========================================================================
+   NEXORA Color System — Unified Forest Emerald & Soft Lime Identity
+   ========================================================================== */
+
+:root {
+  --forest-950: #092b1b;
+  --forest-900: #0d3824;
+  --forest-800: #10452c;
+  --forest-700: #176b45;
+  --emerald-600: #238653;
+  --emerald-500: #328b58;
+  --mint-400: #91cba3;
+  --lime-300: #d9f45a;
+  --lime-200: #e8f7a0;
+
+  --app-background: #e8f2ea;
+  --surface-dark: #102e20;
+  --surface-elevated: #17432d;
+
+  /* Semantic Status Scales (Harmonized with Forest Emerald) */
+  --success-500: #328b58;
+  --success-600: #238653;
+  --warning-400: #d9f45a;
+  --warning-600: #9a8715;
+  --error-500: #e86f68;
+  --error-600: #c84a44;
+  --info-400: #91cba3;
+  --info-600: #176b45;
+
+  /* Unified Forest Emerald Module Tokens */
+  --mod-video: #d9f45a;
+  --mod-video-soft: rgba(217, 244, 90, 0.16);
+  --mod-screenshare: #91cba3;
+  --mod-screenshare-soft: rgba(145, 203, 163, 0.16);
+  --mod-chat: #91cba3;
+  --mod-chat-soft: rgba(50, 139, 88, 0.18);
+  --mod-whiteboard: #d9f45a;
+  --mod-whiteboard-soft: rgba(217, 244, 90, 0.16);
+  --mod-files: #328b58;
+  --mod-files-soft: rgba(50, 139, 88, 0.18);
+  --mod-ai: #91cba3;
+  --mod-ai-soft: rgba(145, 203, 163, 0.16);
+  --mod-tasks: #91cba3;
+  --mod-tasks-soft: rgba(145, 203, 163, 0.16);
+  --mod-analytics: #d9f45a;
+  --mod-analytics-soft: rgba(217, 244, 90, 0.16);
+  --mod-security: #d9f45a;
+  --mod-security-soft: rgba(217, 244, 90, 0.16);
+  --mod-notifications: #d9f45a;
+  --mod-notifications-soft: rgba(217, 244, 90, 0.18);
+}

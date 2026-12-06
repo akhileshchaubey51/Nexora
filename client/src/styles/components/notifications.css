@@ -1,0 +1,17 @@
+.nexora-toast {
+  border-radius: var(--radius-xl);
+  background: var(--bg-glass-strong);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-lg);
+}
+
+.nexora-notif-unread {
+  background: var(--accent-soft);
+}
+
+.nexora-notif-badge-pulse {
+  background: var(--mod-notifications);
+  color: #1a150b;
+}

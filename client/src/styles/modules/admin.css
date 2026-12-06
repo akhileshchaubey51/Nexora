@@ -1,0 +1,4 @@
+.nexora-mod-admin {
+  --module-accent: var(--mod-security);
+  --module-accent-soft: var(--mod-security-soft);
+}

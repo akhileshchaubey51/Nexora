@@ -1,0 +1,23 @@
+/* Shared Light Theme Semantic Overrides */
+[data-theme='light'],
+html.light {
+  --bg-glass: rgba(255, 255, 255, 0.84);
+  --bg-glass-strong: rgba(243, 248, 247, 0.94);
+  --shadow-card: 0 10px 28px -10px rgba(9, 43, 53, 0.1);
+  --surface-highlight: rgba(9, 43, 53, 0.04);
+
+  --shadow-xs: 0 1px 2px rgba(9, 43, 53, 0.06);
+  --shadow-sm: 0 2px 8px -2px rgba(9, 43, 53, 0.08);
+  --shadow-md: 0 10px 24px -8px rgba(9, 43, 53, 0.12);
+  --shadow-lg: 0 20px 38px -12px rgba(9, 43, 53, 0.16);
+  --shadow-xl: 0 28px 54px -14px rgba(9, 43, 53, 0.2);
+
+  --success: var(--success-600);
+  --success-soft: rgba(31, 147, 107, 0.12);
+  --warning: var(--warning-600);
+  --warning-soft: rgba(185, 110, 29, 0.12);
+  --danger: var(--error-600);
+  --danger-soft: rgba(207, 69, 78, 0.12);
+  --info: var(--info-600);
+  --info-soft: rgba(30, 112, 153, 0.12);
+}

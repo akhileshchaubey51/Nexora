@@ -1,0 +1,4 @@
+.nexora-mod-calendar {
+  --module-accent: var(--mod-tasks);
+  --module-accent-soft: var(--mod-tasks-soft);
+}

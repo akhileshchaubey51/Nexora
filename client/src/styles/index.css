@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+@theme {
+  --text-xs: 0.84375rem;
+  --text-xs--line-height: 1.35;
+  --text-sm: 0.9375rem;
+  --text-sm--line-height: 1.45;
+  --text-base: 1.03125rem;
+  --text-base--line-height: 1.58;
+  --text-lg: 1.15625rem;
+  --text-lg--line-height: 1.5;
+  --text-xl: 1.3125rem;
+  --text-xl--line-height: 1.38;
+  --text-2xl: 1.625rem;
+  --text-2xl--line-height: 1.25;
+}
+
+/* 1. Design Tokens */
+@import "./tokens/colors.css";
+@import "./tokens/typography.css";
+@import "./tokens/spacing.css";
+@import "./tokens/radius.css";
+@import "./tokens/shadows.css";
+@import "./tokens/motion.css";
+@import "./tokens/gradients.css";
+
+/* 2. Theme Variants & Presets */
+@import "./themes/dark.css";
+@import "./themes/light.css";
+@import "./themes/forest-emerald.css";
+@import "./themes/oceanic-emerald.css";
+@import "./themes/nordic-blue.css";
+@import "./themes/graphite-mint.css";
+@import "./themes/midnight-coral.css";
+@import "./themes/warm-sand.css";
+
+/* 3. Base & Accessibility */
+@import "./base/reset.css";
+@import "./base/global.css";
+@import "./base/accessibility.css";
+
+/* 4. Layout System */
+@import "./layout/app-layout.css";
+@import "./layout/sidebar.css";
+@import "./layout/navbar.css";
+@import "./layout/responsive.css";
+
+/* 5. Component Styles */
+@import "./components/buttons.css";
+@import "./components/cards.css";
+@import "./components/inputs.css";
+@import "./components/modals.css";
+@import "./components/dropdowns.css";
+@import "./components/tooltips.css";
+@import "./components/badges.css";
+@import "./components/tables.css";
+@import "./components/loaders.css";
+@import "./components/notifications.css";
+
+/* 6. Module Accents */
+@import "./modules/dashboard.css";
+@import "./modules/meetings.css";
+@import "./modules/video-room.css";
+@import "./modules/chat.css";
+@import "./modules/whiteboard.css";
+@import "./modules/files.css";
+@import "./modules/ai-assistant.css";
+@import "./modules/calendar.css";
+@import "./modules/analytics.css";
+@import "./modules/admin.css";
+
+/* 7. Visual Effects & Animations */
+@import "./effects/glass.css";
+@import "./effects/shadows.css";
+@import "./effects/gradients.css";
+@import "./effects/hover-effects.css";
+@import "./effects/background-effects.css";
+@import "./effects/3d-effects.css";
+
+@import "./animations/entrances.css";
+@import "./animations/exits.css";
+@import "./animations/transitions.css";
+@import "./animations/loaders.css";
+@import "./animations/micro-interactions.css";
+@import "./animations/scroll-effects.css";
+@import "./animations/communication-effects.css";

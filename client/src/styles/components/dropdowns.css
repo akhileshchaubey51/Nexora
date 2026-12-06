@@ -1,0 +1,16 @@
+.nexora-dropdown-item {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  gap: 0.5rem;
+  border-radius: var(--radius-sm);
+  padding: 0.5rem 0.75rem;
+  font-size: var(--text-body-sm);
+  color: var(--text-secondary);
+  transition: background-color var(--duration-fast) var(--ease-out), color var(--duration-fast) var(--ease-out);
+}
+
+.nexora-dropdown-item:hover {
+  background: var(--surface-highlight);
+  color: var(--text-primary);
+}

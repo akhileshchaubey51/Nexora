@@ -1,0 +1,17 @@
+@keyframes nexora-fade-out {
+  from { opacity: 1; }
+  to { opacity: 0; }
+}
+
+@keyframes nexora-scale-out {
+  from { opacity: 1; transform: scale(1); }
+  to { opacity: 0; transform: scale(0.96); }
+}
+
+.nexora-exit-fade {
+  animation: nexora-fade-out var(--duration-fast) var(--ease-out) forwards;
+}
+
+.nexora-exit-scale {
+  animation: nexora-scale-out var(--duration-fast) var(--ease-out) forwards;
+}

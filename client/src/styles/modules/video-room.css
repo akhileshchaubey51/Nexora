@@ -1,0 +1,38 @@
+.nexora-mod-video {
+  --module-accent: var(--mod-video);
+  --module-accent-soft: var(--mod-video-soft);
+}
+
+.nexora-video-stage {
+  background: radial-gradient(circle at 50% 0%, rgba(35, 134, 83, 0.16), transparent 60%), #071e13;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-xl);
+}
+
+.nexora-video-tile {
+  position: relative;
+  border-radius: var(--radius-xl);
+  background: #092b1b;
+  border: 1px solid var(--border-subtle);
+  overflow: hidden;
+  transition: border-color var(--duration-fast) var(--ease-out);
+}
+
+.nexora-video-tile--speaking {
+  border-color: var(--lime-300);
+  box-shadow: 0 0 0 2px rgba(217, 244, 90, 0.28);
+}
+
+.nexora-video-toolbar {
+  border-radius: var(--radius-xl);
+  background: var(--bg-glass-strong);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid var(--border-subtle);
+}
+
+.nexora-screenshare-badge {
+  background: var(--mod-screenshare-soft);
+  color: var(--mod-screenshare);
+  border-color: rgba(117, 203, 224, 0.35);
+}

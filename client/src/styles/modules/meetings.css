@@ -1,0 +1,4 @@
+.nexora-mod-meetings {
+  --module-accent: var(--mod-video);
+  --module-accent-soft: var(--mod-video-soft);
+}

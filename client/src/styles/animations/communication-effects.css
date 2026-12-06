@@ -1,0 +1,13 @@
+/* Communication & Real-Time Status Keyframes */
+@keyframes nexora-speaking-pulse {
+  0%, 100% {
+    box-shadow: 0 0 0 2px rgba(32, 191, 169, 0.22);
+  }
+  50% {
+    box-shadow: 0 0 0 4px rgba(32, 191, 169, 0.42);
+  }
+}
+
+.nexora-speaking-indicator {
+  animation: nexora-speaking-pulse 1.5s var(--ease-in-out) infinite;
+}

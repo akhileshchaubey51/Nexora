@@ -1,0 +1,15 @@
+.nexora-mod-chat {
+  --module-accent: var(--mod-chat);
+  --module-accent-soft: var(--mod-chat-soft);
+}
+
+.nexora-chat-bubble {
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--border-subtle);
+  background: var(--bg-secondary);
+  transition: border-color var(--duration-fast) var(--ease-out), background-color var(--duration-fast) var(--ease-out);
+}
+
+.nexora-chat-bubble:hover {
+  border-color: rgba(73, 167, 209, 0.35);
+}

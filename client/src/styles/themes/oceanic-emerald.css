@@ -1,0 +1,63 @@
+/* Theme Preset 1: OCEANIC EMERALD (Default Brand Identity) */
+:root,
+[data-preset='oceanic-emerald'][data-theme='dark'],
+[data-preset='oceanic-emerald'].dark {
+  --bg-primary: #07191f;
+  --bg-secondary: #0b222a;
+  --bg-card: #102d36;
+  --bg-card-elevated: #153a43;
+  --bg-input: #092229;
+  --border-subtle: rgba(139, 227, 208, 0.13);
+  --border-strong: rgba(139, 227, 208, 0.28);
+
+  --accent-primary: #20bfa9;
+  --accent-primary-hover: #2dd4bd;
+  --accent-secondary: #75cbe0;
+  --accent-contrast: #052026;
+  --accent-soft: rgba(32, 191, 169, 0.15);
+  --accent-glow: rgba(32, 191, 169, 0.34);
+  --focus-ring: rgba(139, 227, 208, 0.45);
+
+  --text-primary: #f1f8f6;
+  --text-secondary: #a8c1bf;
+  --text-muted: #718c8d;
+
+  --aurora-1: rgba(32, 191, 169, 0.32);
+  --aurora-2: rgba(117, 203, 224, 0.24);
+  --aurora-3: rgba(8, 127, 140, 0.28);
+
+  --chart-1: #20bfa9;
+  --chart-2: #75cbe0;
+  --chart-3: #8be3d0;
+}
+
+[data-preset='oceanic-emerald'][data-theme='light'],
+[data-preset='oceanic-emerald'].light {
+  --bg-primary: #f3f8f7;
+  --bg-secondary: #eaf2f0;
+  --bg-card: #ffffff;
+  --bg-card-elevated: #f8fcfb;
+  --bg-input: #ffffff;
+  --border-subtle: #dce9e5;
+  --border-strong: #b4cec7;
+
+  --accent-primary: #087f8c;
+  --accent-primary-hover: #0a92a1;
+  --accent-secondary: #20bfa9;
+  --accent-contrast: #ffffff;
+  --accent-soft: rgba(8, 127, 140, 0.12);
+  --accent-glow: rgba(8, 127, 140, 0.22);
+  --focus-ring: rgba(8, 127, 140, 0.35);
+
+  --text-primary: #12313a;
+  --text-secondary: #587078;
+  --text-muted: #81949a;
+
+  --aurora-1: rgba(32, 191, 169, 0.16);
+  --aurora-2: rgba(117, 203, 224, 0.18);
+  --aurora-3: rgba(139, 227, 208, 0.16);
+
+  --chart-1: #087f8c;
+  --chart-2: #20bfa9;
+  --chart-3: #49a7d1;
+}

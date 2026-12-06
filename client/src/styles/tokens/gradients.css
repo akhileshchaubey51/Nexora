@@ -1,0 +1,10 @@
+/* ==========================================================================
+   NEXORA Gradient Tokens
+   ========================================================================== */
+
+:root {
+  --gradient-brand: linear-gradient(135deg, var(--accent-primary) 0%, var(--accent-secondary) 100%);
+  --gradient-text: linear-gradient(135deg, var(--text-primary) 0%, var(--accent-primary) 55%, var(--accent-secondary) 100%);
+  --gradient-surface: linear-gradient(180deg, rgba(255, 255, 255, 0.03) 0%, rgba(255, 255, 255, 0) 100%);
+  --gradient-border: linear-gradient(135deg, var(--accent-primary), var(--accent-secondary), transparent 70%);
+}

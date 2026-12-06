@@ -1,0 +1,18 @@
+/* Shared Dark Theme Semantic Overrides */
+:root,
+[data-theme='dark'],
+html.dark {
+  --bg-glass: rgba(11, 34, 42, 0.76);
+  --bg-glass-strong: rgba(7, 25, 31, 0.88);
+  --shadow-card: 0 12px 32px -10px rgba(3, 12, 16, 0.62);
+  --surface-highlight: rgba(255, 255, 255, 0.05);
+
+  --success: var(--success-500);
+  --success-soft: rgba(50, 185, 137, 0.14);
+  --warning: var(--warning-400);
+  --warning-soft: rgba(230, 173, 82, 0.14);
+  --danger: var(--error-500);
+  --danger-soft: rgba(228, 109, 114, 0.14);
+  --info: var(--info-400);
+  --info-soft: rgba(73, 167, 209, 0.14);
+}

@@ -1,0 +1,8 @@
+/* CSS Scroll-Driven Reveal Animations with Safe Fallback */
+@supports (animation-timeline: view()) {
+  .nexora-scroll-reveal {
+    animation: nexora-fade-up linear both;
+    animation-timeline: view();
+    animation-range: entry 0% cover 22%;
+  }
+}

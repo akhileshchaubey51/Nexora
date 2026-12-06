@@ -1,0 +1,8 @@
+.nexora-transition-smooth {
+  transition:
+    color var(--duration-standard) var(--ease-smooth),
+    background-color var(--duration-standard) var(--ease-smooth),
+    border-color var(--duration-standard) var(--ease-smooth),
+    transform var(--duration-standard) var(--ease-out),
+    opacity var(--duration-standard) var(--ease-out);
+}

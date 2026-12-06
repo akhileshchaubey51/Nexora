@@ -1,0 +1,18 @@
+.nexora-mod-ai {
+  --module-accent: var(--mod-ai);
+  --module-accent-soft: var(--mod-ai-soft);
+}
+
+.nexora-ai-banner {
+  border-radius: var(--radius-xl);
+  border: 1px solid rgba(255, 130, 110, 0.32);
+  background: var(--mod-ai-soft);
+}
+
+.nexora-ai-pulse {
+  width: 8px;
+  height: 8px;
+  border-radius: var(--radius-full);
+  background: var(--mod-ai);
+  animation: nexora-pulse-ring 1.8s infinite;
+}
